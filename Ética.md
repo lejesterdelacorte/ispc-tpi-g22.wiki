@@ -40,4 +40,14 @@ Ley 25.326 de Protección de Datos Personales: Esta ley protege los datos person
 
 
 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y a quien.
+En situaciones de negligencia por parte de los programadores en la provincia de Córdoba, Argentina, se deben considerar varios aspectos legales y recurrir a las instituciones correspondientes para abordar el caso de acuerdo con la normativa vigente. A continuación, se presenta una respuesta concisa basada en las leyes y regulaciones aplicables:
+
+Ley Provincial N° 7642:
+* Regulación Profesional: Esta ley regula el ejercicio de las profesiones en Ciencias Informáticas en la Provincia de Córdoba, estableciendo normas relacionadas con la ética, la responsabilidad profesional y el ejercicio de la profesión.
+* Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba: Es el organismo encargado de velar por el cumplimiento de las normativas y la ética profesional en el ámbito de las Ciencias Informáticas en la provincia. En casos de negligencia, se puede acudir a este consejo, que cuenta con un tribunal arbitral y de disciplina para juzgar y entender los casos.
+
+Código Penal de la Nación y Ley 26.388 (Ley de Delitos Informáticos):
+* Responsabilidad Penal: En casos graves de negligencia que involucren violaciones a la ley penal, los programadores pueden enfrentar cargos penales. La Ley de Delitos Informáticos establece penas para actividades como acceso ilegítimo a sistemas informáticos, daño informático o interceptación ilegítima de comunicaciones.
 8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
+
+Si un cliente decide reemplazar el sistema por otro proveedor, se debe actuar éticamente asegurando una transición fluida. Informar claramente al cliente, cumplir con todas las obligaciones contractuales pendientes y respetar la confidencialidad. Colaborar profesionalmente con el nuevo proveedor, proporcionando documentación y soporte necesarios. Devolver todos los activos del cliente y manejar cualquier disputa de manera justa. Mantener la integridad, lealtad, respeto, y actuar conforme a la Ley Provincial N° 7642 y el Código Civil y Comercial de la Nación.
