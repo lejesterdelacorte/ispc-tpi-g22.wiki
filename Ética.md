@@ -31,6 +31,9 @@ En el artículo n°68 se especifican las posibles sanciones que el tribunal podr
 Por otra parte dependiendo de la gravedad del caso y la naturaleza de los datos divulgados, se podría iniciar una acción judicial por violación de la Ley de Protección de Datos Personales (ley n° 25.326), lo que puede conllevar sanciones civiles y penales.
 
 5. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
+
+En caso de que se reutilice el código para fines personales sin autorización, el afectado puede presentar una queja ante el Consejo Profesional de Ciencias Informáticas y emprender acciones legales tanto penales por violación de la propiedad intelectual (Ley 11.723) como civiles por daños y perjuicios.
+
 6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y a quien.
 8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
