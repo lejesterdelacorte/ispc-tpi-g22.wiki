@@ -35,5 +35,9 @@ Por otra parte dependiendo de la gravedad del caso y la naturaleza de los datos 
 En caso de que se reutilice el código para fines personales sin autorización, el afectado puede presentar una queja ante el Consejo Profesional de Ciencias Informáticas y emprender acciones legales tanto penales por violación de la propiedad intelectual (Ley 11.723) como civiles por daños y perjuicios.
 
 6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
+
+Ley 25.326 de Protección de Datos Personales: Esta ley protege los datos personales de los ciudadanos argentinos y establece que las bases de datos deben ser seguras y que cualquier acceso o modificación no autorizada es ilegal. La empresa puede denunciar el incidente ante la Agencia de Acceso a la Información Pública, que es la autoridad de control en esta materia.
+
+
 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y a quien.
 8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
