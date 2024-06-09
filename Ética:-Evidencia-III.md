@@ -22,6 +22,31 @@ c) Derechos de Autor:
 Cumplir con la Ley de Propiedad Intelectual (Ley 11.723) para proteger el software como obra intelectual.
 Registrar el software en el RNPI para obtener derechos exclusivos sobre el mismo.
 
+2- La Ley de Propiedad Intelectual en Argentina nos proporciona una estructura de protección para el software, permitiéndonos a los creadores protegernos contra la replicación no autorizada y tomar medidas legales efectivas en caso de infracción. Una vez registrados en el DNDA, contamos con la legalidad que nos reconoce como los titulares de los derechos de autor. Esto nos otorga protección contra la distribución y el uso no autorizado del software, así como la presunción de autoría, lo que facilita las cosas en una posible disputa.
+
+Derechos Exclusivos
+Como titulares de los derechos de autor, tenemos los derechos exclusivos de:
+
+Reproducir: Hacer copias del software.
+Distribuir: Vender, alquilar o distribuir copias del software.
+Modificar: Realizar cambios o adaptaciones al software.
+Cualquier persona que realice estas acciones sin nuestra autorización comete una infracción. En caso de que se cometa una infracción, podemos respaldarnos legalmente mediante:
+
+Acciones Legales
+Demandas Civiles: Podemos interponer demandas para reclamar compensaciones económicas por los daños y perjuicios causados por la infracción.
+
+Medidas Cautelares: Podemos solicitar al juez medidas provisionales, como la suspensión de la distribución del software no autorizado, para prevenir daños mayores mientras se resuelve el litigio.
+
+Acciones Penales: En casos graves, donde la infracción sea deliberada y significativa, podemos iniciar acciones penales que pueden llevar a sanciones más severas, incluyendo multas y penas de prisión para los infractores.
+
+Registro en el RNPI
+El registro del software en el Registro Nacional de Propiedad Intelectual (RNPI) refuerza nuestra posición legal, proporcionando una prueba formal de nuestra autoría. Esto no solo facilita la defensa de nuestros derechos en disputas legales, sino que también actúa como un disuasivo para posibles infractores al demostrar que estamos preparados para proteger nuestros derechos de autor.
+
+Protección Internacional
+La Ley de Propiedad Intelectual también nos permite proteger nuestros derechos a nivel internacional mediante tratados y acuerdos de los que Argentina es parte, como el Convenio de Berna. Esto nos ayuda a salvaguardar nuestros derechos en otros países, ofreciendo una cobertura más amplia y robusta para nuestra propiedad intelectual.
+
+En resumen, la Ley de Propiedad Intelectual en Argentina nos otorga una protección integral para el software, asegurando que nuestros derechos como autores sean respetados y defendidos tanto a nivel nacional como internacional.
+
 3- Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
 Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, la empresa puede respaldarse legalmente en el Convenio sobre la Ciberdelincuencia de Budapest (2001). Este tratado busca combatir los delitos informáticos mediante la armonización de leyes nacionales y la cooperación internacional. El convenio establece un marco legal para enfrentar delitos cibernéticos, incluyendo la infracción de derechos de autor y el uso no autorizado de software.
