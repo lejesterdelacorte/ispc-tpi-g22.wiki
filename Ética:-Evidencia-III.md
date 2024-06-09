@@ -1,6 +1,26 @@
-3-Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
+1-Para que el programa sea parte del Registro Nacional de Software, es necesario seguir los pasos establecidos por la Ley 11.723. Estos pasos son los siguientes:
 
-Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, la empresa puede respaldarse legalmente en el Convenio sobre la Ciberdelincuencia de Budapest (2001). Este tratado busca combatir los delitos informáticos mediante la armonización de leyes nacionales y la cooperación internacional. El convenio establece un marco legal para enfrentar delitos cibernéticos, incluyendo la infracción de derechos de autor y el uso no autorizado de software.
+Identificar claramente el programa de computación, incluyendo tanto el código fuente como el código objeto.
+Recopilar todos los elementos y documentos necesarios para el depósito, que usualmente incluyen una copia del código fuente, documentación técnica y cualquier otro material necesario para identificar y reproducir el programa, tal como lo establece el artículo 57.
+Realizar el depósito de los elementos y documentos del software en el Registro Nacional de Propiedad Intelectual dentro de los tres meses siguientes a su publicación. En caso de que el software no haya sido publicado en una edición de lujo o limitada a cien ejemplares, se debe depositar una copia (artículo 57).
+Presentar el programa en el Registro Nacional de Propiedad Intelectual para su inscripción, junto con los ejemplares o copias correspondientes. Al realizar este trámite, se obtendrá un recibo provisorio que identifica la obra y constata su inscripción (artículo 58). Posteriormente, el Registro Nacional de Propiedad Intelectual publicará diariamente en el Boletín Oficial la lista de obras presentadas para inscripción, incluyendo detalles como el título, autor, editor, clase a la que pertenece y otros datos relevantes (artículo 59).
+Si en el plazo de un mes desde la publicación en el Boletín Oficial no se presenta ninguna oposición, el RNPI inscribirá la obra y, a solicitud de los autores, otorgará el título de propiedad definitivo (artículo 59).
+Adicionalmente, es crucial considerar otros aspectos como la privacidad, seguridad y derechos de autor:
+
+a) Privacidad y Protección de Datos:
+
+Cumplir con la Ley de Protección de Datos Personales (Ley 25.326).
+Asegurar que los datos personales sean tratados de manera confidencial y solo para los fines para los que fueron recolectados.
+Registrar las bases de datos en la Agencia de Acceso a la Información Pública.
+b) Seguridad:
+
+Implementar medidas adecuadas de seguridad informática para proteger los datos.
+Realizar auditorías de seguridad periódicas.
+Utilizar cifrado para proteger la información sensible.
+c) Derechos de Autor:
+
+Cumplir con la Ley de Propiedad Intelectual (Ley 11.723) para proteger el software como obra intelectual.
+Registrar el software en el RNPI para obtener derechos exclusivos sobre el mismo.
 
 4-Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
@@ -38,8 +58,3 @@ IV-Documentación y auditoria
 
 Se mantendrá documentación detallada que describa las medidas de seguridad implementadas, los resultados de las evaluaciones de riesgos y las políticas adoptadas.
 Se realizarán auditorías periódicas para evaluar la efectividad de las medidas de seguridad y realizar ajustes según sea necesario.
-
-6- Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.
-
-La Ley Nacional de Protección de Datos Personales N° 25.326 regula el manejo de la información personal en Argentina. Además, la provincia de Córdoba puede tener legislación complementaria en esta materia.
-Para respaldar su denuncia, el usuario puede reunir evidencia que demuestre la divulgación no autorizada de sus datos personales, como correos electrónicos, capturas de pantalla y registros de acceso, entre otros. Contar con el asesoramiento de un abogado especializado en protección de datos puede ser muy útil para determinar los pasos a seguir y las acciones legales correspondientes. Esto incluye la presentación de una denuncia ante la autoridad de control competente y la posible interposición de una demanda judicial por daños y perjuicios.
